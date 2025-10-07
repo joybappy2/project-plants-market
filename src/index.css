@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark , cupcake, valentine;
+}
+
+a.active{
+  background-color:  #fe8039;
+  color: white;
+}
